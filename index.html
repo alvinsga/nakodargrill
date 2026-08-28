@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAKODAR | Glasgow Townhouse & Charcoal Grill</title>
+  <meta name="description"
+    content="Nakodar Grill — Authentic Indian cuisine, live charcoal tandoor, and heated garden terrace in a historic Glasgow townhouse.">
+  <meta name="theme-color" content="#EAE5DC">
+
+  <!-- Favicon -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍢</text></svg>">
+
+  <!-- Google Fonts: Syne & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+
+<body>
+
+  <!-- Top Announcement Bar -->
+  <header class="top-nav-bar">
+    <div class="container-fluid">
+
+      <!-- Bulletproof Responsive Brand Title: Generous 1000x150 viewBox with internal safety margins (zero cut-off anywhere) -->
+      <a href="#" class="brand-title-link" aria-label="NAKODAR GRILL GLASGOW">
+        <svg class="brand-svg-title" viewBox="0 0 1000 150" preserveAspectRatio="xMidYMid meet"
+          xmlns="http://www.w3.org/2000/svg">
+          <text x="500" y="112" text-anchor="middle" dominant-baseline="auto" class="svg-brand-text" textLength="920"
+            lengthAdjust="spacingAndGlyphs">NAKODAR</text>
+        </svg>
+      </a>
+
+      <!-- Minimal Sub Navigation Bar with Order Online Button -->
+      <div class="sub-nav-row">
+        <nav class="nav-links-left">
+          <a href="#menu" class="nav-item">Menu</a>
+          <a href="https://nakodar.orderyoyo.com/?scroll-to-menu=true" target="_blank" rel="noopener"
+            class="nav-item nav-item-order">Order Online ↗</a>
+          <a href="#reservation" class="nav-item open-modal-btn">Reservation</a>
+          <a href="#about" class="nav-item">About</a>
+          <a href="#contact" class="nav-item">Contact us</a>
+        </nav>
+
+        <div class="nav-links-right">
+          <span class="location-tag">13 Annfield Place, Glasgow, G31 2XQ</span>
+          <a href="tel:+441415564118" class="phone-link">+44 141 556 4118</a>
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Menu Dropdown -->
+  <div class="mobile-dropdown" id="mobileDropdown">
+    <a href="#menu" class="m-nav-item">Menu</a>
+    <a href="https://nakodar.orderyoyo.com/?scroll-to-menu=true" target="_blank" rel="noopener"
+      class="m-nav-item highlight">Order Online ↗</a>
+    <a href="#reservation" class="m-nav-item open-modal-btn">Reservation</a>
+    <a href="#about" class="m-nav-item">About</a>
+    <a href="#contact" class="m-nav-item">Contact &amp; Hours</a>
+    <div class="m-address-block">13 Annfield Place, Glasgow, G31 2XQ</div>
+  </div>
+
+  <main>
+    <!-- Hero Editorial Intro & Photo Section -->
+    <section class="hero-section">
+      <div class="container-fluid">
+
+        <!-- Manifesto Header Row -->
+        <div class="hero-intro-grid">
+          <div class="hero-manifesto">
+            <h2>
+              DISCOVER THE AUTHENTIC FLAVOURS OF NORTH INDIA AT OUR GLASGOW TOWNHOUSE.
+            </h2>
+          </div>
+
+          <div class="hero-description">
+            <p>
+              Indulge in traditional tandoori dishes, slow-simmered karahis, and freshly slapped naan, expertly prepared
+              over live tandoor to showcase the rich culinary heritage of Punjab in an intimate 19th-century Scottish
+              townhouse.
+            </p>
+          </div>
+
+          <div class="hero-side-cta">
+            <a href="#menu" class="vertical-cta">
+              <span>SEE MENU</span>
+              <span class="down-arrow">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Clean Hero Photo with Signature White Ribbon Swirl (No text overlay) -->
+        <div class="hero-image-wrapper">
+          <!-- Fluid White Ribbon SVG Vector Overlay -->
+          <svg class="ribbon-overlay" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg"
+            preserveAspectRatio="none">
+            <path d="M-60 210 C 200 60, 320 20, 420 120 C 490 190, 560 30, 690 100 C 850 190, 1050 110, 1260 170"
+              stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" fill="none" />
+            <path d="M 400 120 C 430 50, 490 50, 490 120 C 490 170, 420 190, 380 130" stroke="#FFFFFF"
+              stroke-width="4.5" stroke-linecap="round" fill="none" />
+          </svg>
+
+          <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=2400&q=85"
+            alt="Nakodar Grill Townhouse Dining Room" class="hero-main-photo">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Minimal Interactive Menu Section (No Prices, No Order Buttons inside items, Collapsed by Default) -->
+    <section class="menu-list-section" id="menu">
+      <div class="container-fluid">
+
+        <div class="menu-accordion">
+
+          <!-- Category 1: Appetizers -->
+          <div class="menu-row" data-category="appetizers">
+            <div class="menu-row-header">
+              <div class="row-banner-preview">
+                <h3 class="row-title">APPETIZERS &amp; STREET CHATS</h3>
+              </div>
+              <span class="row-arrow">↗</span>
+            </div>
+            <div class="menu-row-expanded">
+              <div class="expanded-inner">
+                <div class="dish-item-preview">
+                  <span class="dish-name">Vegetable &amp; Haggis Pakoras</span>
+                  <p class="dish-d">Crispy spiced fritters served with tangy tamarind and cooling mint chutney.</p>
+                </div>
+                <div class="dish-item-preview">
+                  <span class="dish-name">Amritsari Fish Tikka</span>
+                  <p class="dish-d">Scottish haddock chunks marinated with carom seeds, gram flour, and lemon juice.</p>
+                </div>
+                <div class="dish-item-preview">
+                  <span class="dish-name">Chaat Papdi</span>
+                  <p class="dish-d">Crisp wheat crisps, spiced potatoes, chickpeas, sweetened yogurt, and sev.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Tandoori Charcoal Grills -->
+          <div class="menu-row" data-category="meat">
+            <div class="menu-row-header">
+              <div class="row-banner-preview">
+                <img src="./assets/images/tandoori-mixed-grill.jpg" alt="Tandoori Mixed Grill" class="row-dish-img">
+                <h3 class="row-title">CHARCOAL TANDOORI GRILLS</h3>
+                <img src="./assets/images/chicken-karahi.jpg" alt="Sizzling Charcoal Meat" class="row-dish-img">
+              </div>
+              <span class="row-arrow">↗</span>
+            </div>
+            <div class="menu-row-expanded">
+              <div class="expanded-inner">
+                <div class="dish-item-preview">
+                  <span class="dish-name">Tandoori Mixed Sizzler</span>
+                  <p class="dish-d">Lamb tikka, seekh kebab, chicken on the bone, and king prawns seared over natural
+                    coals.</p>
+                </div>
+                <div class="dish-item-preview">
+                  <span class="dish-name">Lamb Chops Peshawari</span>
+                  <p class="dish-d">Tender lamb cutlets steeped in raw papaya, toasted cumin, garlic, and mustard oil.
+                  </p>
+                </div>
+                <div class="dish-item-preview">
+                  <span class="dish-name">Murgh Malai Tikka</span>
+                  <p class="dish-d">Boneless chicken breasts steeped in rich cream, crushed green cardamom, and mild
+                    cheddar.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Traditional Karahis & Curries -->
+          <div class="menu-row" data-category="curries">
+            <div class="menu-row-header">
+              <div class="row-banner-preview">
+                <img src="./assets/images/butter-chicken.jpg" alt="Butter Chicken" class="row-dish-img">
+                <h3 class="row-title">HERITAGE KARAHIS &amp; CURRIES</h3>
+                <img src="./assets/images/chicken-karahi.jpg" alt="Desi Chicken Karahi" class="row-dish-img">
+              </div>
+              <span class="row-arrow">↗</span>
+            </div>
+            <div class="menu-row-expanded">
+              <div class="expanded-inner">
+                <div class="dish-item-preview">
+                  <span class="dish-name">Desi Chicken Karahi</span>
+                  <p class="dish-d">Simmered in a traditional iron wok with fresh ginger juliennes, whole spices, and
+                    green chillies.</p>
+                </div>
+                <div class="dish-item-preview">
+                  <span class="dish-name">Old Delhi Butter Chicken</span>
+                  <p class="dish-d">Clay-oven roasted chicken in a velvety reduction of plum tomatoes, butter, and dried
+                    fenugreek.</p>
+                </div>
+                <div class="dish-item-preview">
+                  <span class="dish-name">Railway Lamb Curry</span>
+                  <p class="dish-d">Slow-braised Scottish lamb with baby potatoes, whole red chillies, and fried curry
+                    leaves.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Clay Oven Naans & Breads -->
+          <div class="menu-row" data-category="breads">
+            <div class="menu-row-header">
+              <div class="row-banner-preview">
+                <img src="./assets/images/garlic-naan.jpg" alt="Garlic Naan" class="row-dish-img">
+                <h3 class="row-title">CLAY OVEN BREADS &amp; RICE</h3>
+                <img src="./assets/images/garlic-naan.jpg" alt="Tandoori Naan" class="row-dish-img">
+              </div>
+              <span class="row-arrow">↗</span>
+            </div>
+            <div class="menu-row-expanded">
+              <div class="expanded-inner">
+                <div class="dish-item-preview">
+                  <span class="dish-name">Garlic &amp; Coriander Naan</span>
+                  <p class="dish-d">Hand-stretched and slapped onto blazing clay walls, brushed with pure ghee and
+                    roasted garlic.</p>
+                </div>
+                <div class="dish-item-preview">
+                  <span class="dish-name">Peshwari Sweet Naan</span>
+                  <p class="dish-d">Stuffed with desiccated coconut, golden raisins, ground almonds, and honey.</p>
+                </div>
+                <div class="dish-item-preview">
+                  <span class="dish-name">Aromatics Saffron Pilau</span>
+                  <p class="dish-d">Aged basmati rice infused with Kashmiri saffron strands, cloves, and star anise.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 5: Drinks, Beers & Cellar -->
+          <div class="menu-row" data-category="drinks">
+            <div class="menu-row-header">
+              <div class="row-banner-preview">
+                <h3 class="row-title">SCOTTISH CRAFT BEERS &amp; WINES</h3>
+              </div>
+              <span class="row-arrow">↗</span>
+            </div>
+            <div class="menu-row-expanded">
+              <div class="expanded-inner">
+                <div class="dish-item-preview">
+                  <span class="dish-name">Glasgow Craft IPA (Draft)</span>
+                  <p class="dish-d">Crisp, citrus-forward locally brewed IPA crafted to pair with tandoori spices.</p>
+                </div>
+                <div class="dish-item-preview">
+                  <span class="dish-name">Cobra Lager (Chilled Pint)</span>
+                  <p class="dish-d">Smooth, double-filtered classic Indian lager on tap.</p>
+                </div>
+                <div class="dish-item-preview">
+                  <span class="dish-name">Barossa Valley Shiraz</span>
+                  <p class="dish-d">Rich black cherry notes with spiced pepper finish, ideal for lamb chops and karahis.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- The Townhouse (About & Atmosphere) -->
+    <section class="story-section" id="about">
+      <div class="container-fluid">
+        <div class="story-grid">
+
+          <div class="story-col">
+            <span class="eyebrow-small">13 ANNFIELD PLACE</span>
+            <h2 class="story-heading">HISTORIC TOWNHOUSE DINING IN GLASGOW.</h2>
+          </div>
+
+          <div class="story-col text-col">
+            <p>
+              Set within a landmark Scottish sandstone townhouse in Dennistoun, Nakodar Grill combines the honest warmth
+              of live charcoal cooking with an intimate, art-filled dining sanctuary.
+            </p>
+            <p>
+              Whether you are sharing sizzling platters with family in the main dining room, or enjoying cold craft
+              pints in our heated garden terrace, we welcome you with celebrated North Indian hospitality.
+            </p>
+            <div class="story-actions">
+              <button class="btn-minimal open-modal-btn">Reserve a Table ↗</button>
+              <a href="https://nakodar.orderyoyo.com/?scroll-to-menu=true" target="_blank" rel="noopener"
+                class="btn-minimal">Order Takeaway ↗</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Practical Details: Hours & Location Strip (Updated exact hours) -->
+    <section class="details-section" id="contact">
+      <div class="container-fluid">
+        <div class="details-grid">
+
+          <div class="details-col">
+            <span class="detail-label">LOCATION</span>
+            <p class="detail-val">
+              13 Annfield Place, Dennistoun<br>
+              Glasgow, G31 2XQ, Scotland
+            </p>
+            <a href="https://maps.app.goo.gl/XeKYky3Lp6waKPNy7" target="_blank" rel="noopener" class="detail-link">
+              Open Google Maps ↗
+            </a>
+          </div>
+
+          <div class="details-col">
+            <span class="detail-label">OPENING HOURS</span>
+            <div class="hours-compact">
+              <div class="h-row"><span>Friday</span><strong>12:00 PM – 11:00 PM</strong></div>
+              <div class="h-row"><span>Saturday</span><strong>12:00 PM – 11:00 PM</strong></div>
+              <div class="h-row"><span>Sunday</span><strong>5:00 PM – 10:00 PM</strong></div>
+              <div class="h-row"><span>Monday</span><strong>5:00 PM – 10:00 PM</strong></div>
+              <div class="h-row"><span>Tuesday</span><strong>5:00 PM – 10:00 PM</strong></div>
+              <div class="h-row"><span>Wednesday</span><strong>5:00 PM – 10:00 PM</strong></div>
+              <div class="h-row"><span>Thursday</span><strong>5:00 PM – 10:00 PM</strong></div>
+            </div>
+          </div>
+
+          <div class="details-col">
+            <span class="detail-label">RESERVATIONS &amp; ORDERS</span>
+            <p class="detail-val">
+              Phone: +44 141 556 4118<br>
+              Email: info@nakodargrill.co.uk<br>
+              Dedicated Customer Parking Available
+            </p>
+            <button class="btn-minimal open-modal-btn">Book Table Online ↗</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer">
+    <div class="container-fluid footer-flex">
+      <div class="footer-left">
+        <span class="footer-brand">NAKODAR GRILL</span>
+        <span class="footer-copy">&copy; <span id="year">2026</span> All rights reserved.</span>
+      </div>
+      <div class="footer-right">
+        <a href="https://www.instagram.com/nakodargrill/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://maps.app.goo.gl/XeKYky3Lp6waKPNy7" target="_blank" rel="noopener">Google Maps</a>
+        <a href="https://nakodar.orderyoyo.com/?scroll-to-menu=true" target="_blank" rel="noopener">Order Yoyo</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimal Clean Reservation Modal -->
+  <div class="modal" id="reserveModal" aria-hidden="true">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal">&times;</button>
+
+      <span class="eyebrow-small">RESERVATION</span>
+      <h2 class="modal-heading">BOOK A TABLE</h2>
+      <p class="modal-sub">Reservations for the Townhouse Dining Room &amp; Heated Garden Terrace.</p>
+
+      <form id="resForm" class="clean-form">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="fDate">DATE</label>
+            <input type="date" id="fDate" required>
+          </div>
+          <div class="form-field">
+            <label for="fTime">TIME</label>
+            <select id="fTime" required>
+              <optgroup label="Lunch (Fri &amp; Sat)">
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="12:30 PM">12:30 PM</option>
+                <option value="1:00 PM">1:00 PM</option>
+                <option value="1:30 PM">1:30 PM</option>
+                <option value="2:00 PM">2:00 PM</option>
+                <option value="2:30 PM">2:30 PM</option>
+              </optgroup>
+              <optgroup label="Dinner (Daily)">
+                <option value="5:00 PM">5:00 PM</option>
+                <option value="5:30 PM">5:30 PM</option>
+                <option value="6:00 PM">6:00 PM</option>
+                <option value="6:30 PM">6:30 PM</option>
+                <option value="7:00 PM">7:00 PM</option>
+                <option value="7:30 PM">7:30 PM</option>
+                <option value="8:00 PM">8:00 PM</option>
+                <option value="8:30 PM">8:30 PM</option>
+                <option value="9:00 PM">9:00 PM</option>
+                <option value="9:30 PM">9:30 PM</option>
+                <option value="10:00 PM">10:00 PM (Fri/Sat)</option>
+              </optgroup>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="fGuests">GUESTS</label>
+            <select id="fGuests" required>
+              <option value="1 Guest">1 Guest</option>
+              <option value="2 Guests" selected>2 Guests</option>
+              <option value="3 Guests">3 Guests</option>
+              <option value="4 Guests">4 Guests</option>
+              <option value="5 Guests">5 Guests</option>
+              <option value="6+ Group">6+ Group</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="fArea">SEATING</label>
+            <select id="fArea">
+              <option value="Townhouse Dining Room">Townhouse Dining Room</option>
+              <option value="Heated Terrace">Heated Garden Terrace</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="fName">FULL NAME</label>
+          <input type="text" id="fName" placeholder="Your name" required>
+        </div>
+
+        <div class="form-field">
+          <label for="fPhone">PHONE NUMBER</label>
+          <input type="tel" id="fPhone" placeholder="+44 ..." required>
+        </div>
+
+        <button type="submit" class="btn-submit">CONFIRM RESERVATION ↗</button>
+      </form>
+
+      <div class="modal-success hidden" id="resSuccess">
+        <h3 class="success-title">RESERVATION RECEIVED</h3>
+        <p>Thank you, <strong id="sName"></strong>. Your booking for <strong id="sDetails"></strong> at Nakodar Grill
+          Glasgow is requested.</p>
+        <button class="btn-submit" id="sClose">CLOSE</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./scripts/app.js"></script>
+</body>
+
+</html>
